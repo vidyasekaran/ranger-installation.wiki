@@ -5,6 +5,8 @@ https://cwiki.apache.org/confluence/display/RANGER/Ranger+Installation+Guide
 
 https://github.com/apache/ranger
 
+Installed gcc using 
+https://gist.github.com/application2000/73fd6f4bf1be6600a2cf9f56315a2d91
 
 
 mysql -u root -p
