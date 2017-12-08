@@ -19,3 +19,6 @@ Follow hadoop blueprints - chap 7 build datalake for ranger - to setup HDFS perm
 
 for install i followed https://cwiki.apache.org/confluence/display/RANGER/Ranger+Installation+Guide
 
+Currently using below to install ranger
+https://cwiki.apache.org/confluence/display/RANGER/Apache+Ranger+0.5.0+Installation
+
